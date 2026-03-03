@@ -1,21 +1,16 @@
+import datetime
+
 a = 7
 b = 2
-day_of_week = 1
-month_of_year = 3
+today = datetime.datetime.today()
+day_of_week = today.weekday()
+month_of_year = today.month
+a = a + day_of_week
+b += month_of_year
 
-a = 7 + 1
-b = 2 + 3
-
-print(a)
-print(b)
-
-c = 8 + 5
-print(c)
-
-d = "xyz" * (13//3)
-print(d)
-
-8
-5
-13
-xyzxyzxyzxyz
+print(a)  # 8
+print(b)  # 5
+c = a + b
+print(c)  # 13
+d = "xyz" * (c // 3)
+print(d)  # xyzxyzxyzxyz
